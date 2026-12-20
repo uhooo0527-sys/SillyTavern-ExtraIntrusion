@@ -1,0 +1,9 @@
+{
+    "display_name": "Extra Intrusion",
+    "loading_order": 50,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "version": "0.1.0"
+}
